@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "全国招投标 AI 搜索雷达"
+display_name_en: "Nationwide Tender AI Search Radar"
+short_description: "全国招中标自然语言搜索，默认首页快查，按需续页核验，半年分析披露样本及金额口径"
+description: "将自然语言需求整理为全国招中标检索条件，按关键词、地区、主体、时段及公告阶段查询并保留原文依据。默认近30天第1页，按需核验、主动续页；分析默认近6个月并说明样本覆盖。“雷达”不表示已开通持续监控或自动推送。"
+default_prompt: "使用 $nationwide-tender-ai-search-radar 将我的需求转成招中标检索条件，默认全国近30天第1页，先给结果和匹配依据；按需核验，分析默认近6个月，不自动全量或开通监控。"
+examples_zh:
+- "查江苏近30天数据中心相关招标和中标公告，先展示第1页，给出匹配依据、原文入口及待核验项。"
+- "找全国近30天医院采购意向，关注医疗设备，先展示第1页，区分采购意向与可参与采购公告。"
+- "分析江苏招中标情况，未指定时间时默认近6个月，说明样本覆盖、公告与项目统计单位及金额口径，必要时再扩展历史范围。"
+examples_en:
+- "Find data-center-related tenders and awards in Jiangsu from the past 30 days, starting with page one and showing matching evidence, source links and unverified items."
+- "Find nationwide hospital procurement intentions for medical equipment from the past 30 days, starting with page one and distinguishing intentions from actionable procurement notices."
+- "Analyze tenders and awards in Jiangsu, defaulting to the past six calendar months when unspecified, disclosing sample coverage, notice versus project counts and amount definitions before offering a longer period."
+interface:
+  display_name: "全国招投标 AI 搜索雷达"
+  short_description: "全国招中标自然语言搜索，默认首页快查，按需续页核验，半年分析披露样本及金额口径"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $nationwide-tender-ai-search-radar 将我的需求转成招中标检索条件，默认全国近30天第1页，先给结果和匹配依据；按需核验，分析默认近6个月，不自动全量或开通监控。"
